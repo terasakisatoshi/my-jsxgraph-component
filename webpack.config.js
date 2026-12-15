@@ -52,6 +52,7 @@ module.exports = (env, argv) => {
         },
         devtool,
         externals,
+        ...(overrides.devServer ? {devServer: overrides.devServer} : {}),
         module: {
             rules: [
                 {
@@ -67,7 +68,9 @@ module.exports = (env, argv) => {
                         {
                             loader: 'style-loader',
                             options: {
-                                insertAt: 'top'
+                                insert: function insertAtTop(element) {
+                                    document.head.insertBefore(element, document.head.firstChild);
+                                }
                             }
                         },
                         {
