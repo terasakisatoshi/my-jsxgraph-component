@@ -21,6 +21,9 @@ class App extends Component {
         return (
             <div>
                 <JXGBoard
+                    id="jsxgraph-demo"
+                    example={0}
+                    style={{width: '600px', height: '400px'}}
                     setProps={this.setProps}
                     {...this.state}
                 />

@@ -15,7 +15,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 If you have selected install_dependencies during the prompt, you can skip this part.
 
-1. Install npm packages
+1. Install npm packages (Node.js 22.15 or newer and npm 10 or newer)
     ```
     $ npm install
     ```
