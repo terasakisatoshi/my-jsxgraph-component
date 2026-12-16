@@ -1,8 +1,7 @@
 {
   "extends": ["eslint:recommended", "prettier"],
-  "parser": "babel-eslint",
   "parserOptions": {
-    "ecmaVersion": 6,
+    "ecmaVersion": 2022,
     "sourceType": "module",
     "ecmaFeatures": {
       "arrowFunctions": true,
@@ -100,7 +99,6 @@
     "react/no-unknown-property": ["error"],
     "react/prefer-es6-class": ["error", "always"],
     "react/prop-types": "error",
-    "valid-jsdoc": ["off"],
     "yoda": ["error"],
     "spaced-comment": ["error", "always", {
       "block": {
